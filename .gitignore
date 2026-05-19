@@ -1,0 +1,23 @@
+# eo-project local management side
+.eo-project/
+.eo-project.json
+
+# WorkBuddy 工作区数据（本地 agent 配置/记忆/skill 软链，不进开源仓库）
+.workbuddy/
+
+# 本地 agent 指引（含本机绝对路径）
+AGENTS.md
+
+# SwiftPM
+.build/
+.swiftpm/
+build/
+Package.resolved
+
+# macOS
+.DS_Store
+
+# Xcode
+*.xcodeproj/
+xcuserdata/
+DerivedData/
